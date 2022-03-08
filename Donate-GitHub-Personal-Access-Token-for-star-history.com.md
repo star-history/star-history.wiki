@@ -1,12 +1,18 @@
 _**`help wanted`**_
 
-Now we have an additional server for star-history.com to generate the SVG chart. If you like, give it a try:
+Now we support embedding live star-history chart with SVG in GitHub markdown 👇. 
 
-Demo link: https://api.star-history.com/svg?repos=bytebase/star-history, its use case: https://github.com/bytebase/star-history
+[![Star History Chart](https://api.star-history.com/svg?repos=bytebase/star-history&type=Date)](https://star-history.com/#bytebase/star-history&Date)
 
-<img width="700" src="https://user-images.githubusercontent.com/24653555/157192661-9821e8e1-8e80-4d8a-8db3-cc975727f3f5.png" />
+The usage is straightforward. We will display the follow code snippet after you query the repository from our star-history.com main page, and you just need to copy that snippet into your GitHub README markdown file.
 
-For giving the easily generating svg power to user without their token and avoiding hitting the GitHub API rate limit, we need our GitHub personal access token pool. Please generate your token following the guide below.
+```markdown
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=bytebase/star-history&type=Date)](https://star-history.com/#bytebase/star-history&Date)
+```
+
+For giving the easily generating SVG power to user without their token and avoiding hitting the GitHub API rate limit, we need our GitHub personal access token pool. If you like to donate one, please generate your token following the guide below.
 
 ## Guide to Generate Token
 
