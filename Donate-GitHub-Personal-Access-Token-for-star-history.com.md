@@ -2,7 +2,7 @@ _**`help wanted`**_
 
 Now we have an additional server for star-history.com to generate the SVG chart. If you like, give it a try: 
 Demo link: https://api.star-history.com/svg?repos=bytebase/star-history, its use case: https://github.com/bytebase/star-history
-![image]()
+![image](https://user-images.githubusercontent.com/24653555/157192661-9821e8e1-8e80-4d8a-8db3-cc975727f3f5.png)
 
 For giving the easily generating svg power to user without their token and avoiding hitting the GitHub API rate limit, we need our GitHub personal access token pool. Please generate your token following the guide below.
 
@@ -22,8 +22,8 @@ For giving the easily generating svg power to user without their token and avoid
 6. Click the copy button and paste it into Our Token Pool;
 ![image](https://user-images.githubusercontent.com/24653555/157191338-fbfa7fc4-6354-44b2-a5a6-3766daf426d8.png)
 
-7. Send your token to sl@bytebase.com.
+7. Send your token to star@bytebase.com.
 
 ---
 
-Thanks for your kind contribution. ❤️
+Thanks for your kind contribution. Let's keep the feature working together💗
