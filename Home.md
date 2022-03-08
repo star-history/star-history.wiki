@@ -1,3 +1,3 @@
 Welcome to the star-history wiki!
 
-* [Donate GitHub Personal Access Token for star-history.com](https://github.com/bytebase/star-history/wiki/Donate-GitHub-Personal-Access-Token-for-star-history.com)
+* [Donate Your GitHub Personal Access Token](https://github.com/bytebase/star-history/wiki/Donate-your-GitHub-Personal-Access-Token)
